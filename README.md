@@ -1,7 +1,3 @@
-<p align="right">
-  <a href="https://github.com/GiuMagnago/GiuMagnago/blob/HEAD/README.pt-BR.md"><kbd>&nbsp;Ler em português&nbsp;</kbd></a>
-</p>
- 
 # Hi, I'm Giuseppe! 👋
  
 **Back-End Developer and Data Engineer** who dreams about his coding problems more than he should (or wants to).
