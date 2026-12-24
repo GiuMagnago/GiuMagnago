@@ -4,7 +4,7 @@
  
 # Hi, I'm Giuseppe! 👋
  
-**Back-End Developer and Data Engineer** who dreams about his coding problems more that he should (or wants to).
+**Back-End Developer and Data Engineer** who dreams about his coding problems more than he should (or wants to).
  
 I build REST APIs, data pipelines and the databases behind them. I currently work at Von Braun Labs and hold a Bachelor's degree in Computer Science from UFSCar (Federal University of São Carlos).
  
